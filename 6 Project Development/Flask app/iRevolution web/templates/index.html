@@ -1,0 +1,201 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>iRevolution | Apple iPhone Impact in India</title>
+
+    <!-- Apple Favicon -->
+    <link rel="icon" href="https://upload.wikimedia.org/wikipedia/commons/f/fa/Apple_logo_black.svg">
+
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;800&display=swap" rel="stylesheet">
+
+    <style>
+        html {
+            scroll-behavior: smooth;
+        }
+
+        body {
+            margin: 0;
+            font-family: 'Poppins', sans-serif;
+            background: linear-gradient(135deg, #0f0c29, #302b63, #24243e);
+            color: white;
+        }
+
+        /* Navbar */
+        nav {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 20px 60px;
+            background: rgba(0,0,0,0.5);
+        }
+
+        .logo {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            font-weight: 700;
+            font-size: 22px;
+        }
+
+        .logo img {
+            width: 26px;
+            filter: invert(1);
+        }
+
+        nav ul {
+            list-style: none;
+            display: flex;
+            gap: 25px;
+        }
+
+        nav ul li a {
+            color: white;
+            text-decoration: none;
+        }
+
+        /* Hero */
+        .hero {
+            text-align: center;
+            padding: 120px 20px 80px;
+        }
+
+        .hero h1 {
+            font-size: 48px;
+            margin-bottom: 20px;
+            font-weight: 800;
+        }
+
+        .hero p {
+            max-width: 700px;
+            margin: auto;
+            opacity: 0.85;
+        }
+
+        .buttons {
+            margin-top: 30px;
+        }
+
+        .btn {
+            padding: 12px 25px;
+            margin: 10px;
+            border-radius: 25px;
+            text-decoration: none;
+            font-weight: 600;
+            transition: 0.3s;
+            display: inline-block;
+        }
+
+        .btn-primary {
+            background: #4facfe;
+            color: white;
+        }
+
+        .btn-secondary {
+            border: 2px solid white;
+            color: white;
+        }
+
+        .btn:hover {
+            transform: scale(1.05);
+        }
+
+        .section {
+            padding: 80px 5%;
+        }
+
+        h2 {
+            text-align: center;
+            margin-bottom: 40px;
+        }
+
+        footer {
+            background: rgba(0,0,0,0.6);
+            padding: 30px;
+            text-align: center;
+            margin-top: 60px;
+        }
+    </style>
+</head>
+
+<body>
+
+<nav>
+    <div class="logo">
+        <img src="https://upload.wikimedia.org/wikipedia/commons/f/fa/Apple_logo_black.svg">
+        iRevolution
+    </div>
+
+    <ul>
+        <li><a href="#dashboard">Dashboard</a></li>
+        <li><a href="#story">Story</a></li>
+    </ul>
+</nav>
+
+<section class="hero">
+    <h1>Apple's iPhone Impact in India</h1>
+    <p>
+        A data-driven exploration of market penetration, revenue trends,
+        and consumer behavior across India — powered by Tableau.
+    </p>
+
+    <div class="buttons">
+        <a href="#dashboard" class="btn btn-primary">Explore Dashboard</a>
+        <a href="#story" class="btn btn-secondary">View Story</a>
+    </div>
+</section>
+
+<section class="section" id="dashboard">
+    <h2>Tableau Dashboard</h2>
+
+    <div class='tableauPlaceholder' id='vizDashboard' style='position: relative'>
+        <object class='tableauViz' style='display:none;'>
+            <param name='host_url' value='https://public.tableau.com/' />
+            <param name='embed_code_version' value='3' />
+            <param name='name' value='irevolution_17720355938190/Annualrevenueperformanceovertime' />
+            <param name='tabs' value='yes' />
+            <param name='toolbar' value='yes' />
+        </object>
+    </div>
+</section>
+
+<section class="section" id="story">
+    <h2>Tableau Story</h2>
+
+    <div class='tableauPlaceholder' id='vizStory' style='position: relative'>
+        <object class='tableauViz' style='display:none;'>
+            <param name='host_url' value='https://public.tableau.com/' />
+            <param name='embed_code_version' value='3' />
+            <param name='name' value='irevolution_17720355938190/Story1' />
+            <param name='tabs' value='no' />
+            <param name='toolbar' value='yes' />
+        </object>
+    </div>
+</section>
+
+<footer>
+    <p><strong>Team ID :</strong> LTVIP2026TMIDS82569</p>
+    <p>Akhila Dayantri | Ganesh Sharma</p>
+    <p style="font-size: 14px; opacity: 0.7;">
+        © 2026 iRevolution Project | Built with Flask & Tableau
+    </p>
+</footer>
+
+<script>
+    function loadViz(id) {
+        var divElement = document.getElementById(id);
+        var vizElement = divElement.getElementsByTagName('object')[0];
+        vizElement.style.width = '100%';
+        vizElement.style.height = (divElement.offsetWidth * 0.75) + 'px';
+        var scriptElement = document.createElement('script');
+        scriptElement.src = 'https://public.tableau.com/javascripts/api/viz_v1.js';
+        vizElement.parentNode.insertBefore(scriptElement, vizElement);
+    }
+
+    loadViz('vizDashboard');
+    loadViz('vizStory');
+</script>
+
+</body>
+</html>
+
